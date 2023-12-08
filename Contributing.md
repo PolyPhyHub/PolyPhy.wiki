@@ -60,3 +60,20 @@ or [Miniconda](https://docs.conda.io/en/latest/miniconda.html):
 conda create -n polyphy python=3 six virtualenv pytest pytest-cov
 conda activate polyphy
 ```
+
+## Clone the repository
+
+1. Create an user account on GitHub if you do not already have one.
+
+2. Fork the project [repository](https://github.com/%3CUSERNAME%3E/polyphy): click on the Fork button near the top of the page. This creates a copy of the code under your account on GitHub.
+
+3. Clone this copy to your local disk:
+```
+git clone git@github.com:YourLogin/polyphy.git
+cd polyphy
+```
+
+4. You should run: To be able to import the package under development in the Python REPL.
+```
+pip install -U pip setuptools -e .
+```
