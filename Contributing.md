@@ -154,6 +154,29 @@ source .venv/bin/activate
 ```
   4. [Pytest can drop you](https://docs.pytest.org/en/stable/how-to/failures.html#using-python-library-pdb-with-pytest) in an interactive session in the case an error occurs. In order to do that you need to pass a --pdb option (for example by running tox -- -k <NAME OF THE FALLING TEST> --pdb). You can also setup breakpoints manually instead of using the --pdb option.
 
+## Maintainer tasks
+
+### Releases
+
+If instead you are using a different/private package index, please update the instructions accordingly.
+
+If you are part of the group of maintainers and have correct user permissions on [PyPI](https://pypi.org/), the following steps can be used to release a new version for polyphy:
+
+1. Make sure all unit tests are successful.
+
+2. Tag the current commit on the main branch with a release tag, e.g., v1.2.3.
+
+3. Push the new tag to the upstream [repository](https://github.com/%3CUSERNAME%3E/polyphy), e.g., git push upstream v1.2.3
+
+4. Clean up the dist and build folders with tox -e clean (or rm -rf dist build) to avoid confusion with old builds and Sphinx docs.
+
+Run tox -e build and check that the files in dist have the correct version (no .dirty or [git](https://git-scm.com/) hash) according to the [git](https://git-scm.com/) tag. Also check the sizes of the distributions, if they are too big (e.g., > 500KB), unwanted clutter may have been accidentally included.
+
+Run tox -e publish -- --repository pypi and check that everything was uploaded to [PyPI](https://pypi.org/) correctly.
+
+[1](https://polyphy.readthedocs.io/en/latest/contributing.html#id1)
+Even though, these resources focus on open source projects and communities, the general ideas behind collaborating with other developers to collectively create software are general and can be applied to all sorts of environments, including private companies and proprietary code bases.
+
 
 
 
