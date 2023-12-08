@@ -1,0 +1,1 @@
+©2022, PolyPhyHub. | Powered by [Sphinx 4.5.0](http://sphinx-doc.org/) & [Alabaster 0.7.12](https://github.com/bitprophet/alabaster) | [Page source](https://polyphy.readthedocs.io/en/latest/_sources/contributing.rst.txt)
