@@ -42,10 +42,10 @@ python3 -m http.server --directory 'docs/_build/html'
 ## Code Contributions
    An architecture description, design principles or at least a summary of the main concepts will make it easy for potential contributors to get started quickly.
 
-## Submit an issue
+### Submit an issue
    Before you work on any non-trivial code contribution it’s best to first create a report in the [issue tracker](https://github.com/%3CUSERNAME%3E/polyphy/issues) to start a discussion on the subject. This often provides additional considerations and avoids unnecessary work.
 
-## Create an environment
+### Create an environment
 
 - Before you start coding, we recommend creating an isolated [virtual environment](https://realpython.com/python-virtual-environments-a-primer/) to avoid any problems with your installed Python packages. This can easily be done via either [virtualenv](https://virtualenv.pypa.io/en/stable/):
 
@@ -61,7 +61,7 @@ conda create -n polyphy python=3 six virtualenv pytest pytest-cov
 conda activate polyphy
 ```
 
-## Clone the repository
+### Clone the repository
 
 1. Create an user account on GitHub if you do not already have one.
 
