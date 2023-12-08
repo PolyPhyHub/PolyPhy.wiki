@@ -27,3 +27,36 @@ Please don’t forget to include the closed issues in your search. Sometimes a s
 > Tip: Please notice that the [GitHub web interface](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files) provides a quick way to propose changes in Polyphy’s files. While this mechanism can be tricky for normal code contributions, it works perfectly fine for contributing to the docs and can be quite handy.
 >
 > If you are interested in trying this method out, please navigate to the docs folder in the source [repository](https://github.com/%3CUSERNAME%3E/polyphy), find which file you would like to propose changes, and click on the little pencil icon at the top to open [GitHub’s code editor](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files). Once you finish editing the file, please write a message in the form at the bottom of the page describing which changes you have made and what are the motivations behind them and submit your proposal.
+
+- When working on documentation changes in your local machine, you can compile them using [tox](https://tox.wiki/en/stable/):
+```
+tox -e docs
+```
+
+  and use Python’s built-in web server for a preview in your web browser (http://localhost:8000):
+
+```
+python3 -m http.server --directory 'docs/_build/html'
+```
+
+## Code Contributions
+   An architecture description, design principles or at least a summary of the main concepts will make it easy for potential contributors to get started quickly.
+
+## Submit an issue
+   Before you work on any non-trivial code contribution it’s best to first create a report in the [issue tracker](https://github.com/%3CUSERNAME%3E/polyphy/issues) to start a discussion on the subject. This often provides additional considerations and avoids unnecessary work.
+
+## Create an environment
+
+- Before you start coding, we recommend creating an isolated [virtual environment](https://realpython.com/python-virtual-environments-a-primer/) to avoid any problems with your installed Python packages. This can easily be done via either [virtualenv](https://virtualenv.pypa.io/en/stable/):
+
+```
+virtualenv <PATH TO VENV>
+source <PATH TO VENV>/bin/activate
+```
+
+or [Miniconda](https://docs.conda.io/en/latest/miniconda.html):
+
+```
+conda create -n polyphy python=3 six virtualenv pytest pytest-cov
+conda activate polyphy
+```
