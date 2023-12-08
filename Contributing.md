@@ -77,3 +77,137 @@ cd polyphy
 ```
 pip install -U pip setuptools -e .
 ```
+
+### Implement your changes
+
+1. Create a branch to hold your changes:
+```
+git checkout -b my-feature
+```
+and start making changes. Never work on the main branch!
+
+2. Start your work on this branch. Don’t forget to add [docstrings](https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html) to new functions, modules and classes, especially if they are part of public APIs.
+
+3. Add yourself to the list of contributors in `AUTHORS.rst`.
+
+4. When you’re done editing, do:
+```
+git add <MODIFIED FILES>
+git commit
+```
+to record your changes in [git](https://git-scm.com/).
+
+- Please make sure to see the validation messages from [pre-commit](https://pre-commit.com/) and fix any eventual issues. This should automatically use [flake8](https://flake8.pycqa.org/en/stable/)/[black](https://pypi.org/project/black/) to check/fix the code style in a way that is compatible with the project.
+
+```
+Important
+Don’t forget to add unit tests and documentation in case your contribution adds an additional feature and is not just a bugfix.
+
+Moreover, writing a [descriptive commit message](https://chris.beams.io/posts/git-commit) is highly recommended. In case of doubt, you can check the commit history with:
+
+      git log --graph --decorate --pretty=oneline --abbrev-commit --all
+
+to look for recurring communication patterns.
+```
+5. Please check that your changes don’t break any unit tests with:
+```
+tox
+```
+(after having installed [tox](https://tox.wiki/en/stable/) with `pip install tox` or `pipx`).
+You can also use [tox](https://tox.wiki/en/stable/) to run several other pre-configured tasks in the repository. Try `tox -av` to see a list of the available checks.
+
+### Submit your contribution
+
+1. If everything works fine, push your local branch to GitHub with:
+```
+git push -u origin my-feature
+```
+
+2. Go to the web page of your fork and click “Create pull request” to send your changes for review.
+
+Find more detailed information in [creating a PR](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request). You might also want to open the PR as a draft first and mark it as ready for review after the feedbacks from the continuous integration (CI) system or any required fixes.
+
+### Troubleshooting
+
+1. The following tips can be used when facing problems to build or test the package:
+  1.1 Make sure to fetch all the tags from the upstream [repository](https://github.com/%3CUSERNAME%3E/polyphy). The command `git describe` `--abbrev=0 --tags` should return the version you are expecting. If you are trying to run CI scripts in a fork repository, make sure to push all the tags. You can also try to remove all the egg files or the complete egg folder, i.e., `.eggs`, as well as the `*.egg-info` folders in the src folder or potentially in the root of your project.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
