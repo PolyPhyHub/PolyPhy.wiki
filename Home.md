@@ -32,6 +32,15 @@ The pretty useful extension [autodoc](https://www.sphinx-doc.org/en/master/ext/a
   - [Create Release](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#create-release)
   - [Documentation](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#documentation)
   - [Collaborative Workflows with GitHub](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#collaborative-workflows-with-github)
+- [Changelog](https://github.com/PolyPhyHub/PolyPhy/wiki/Changelog)
+  - [Version 0.0.1-dev](https://github.com/PolyPhyHub/PolyPhy/wiki/Changelog#version-001-dev)
+- [Code of Conduct](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct)
+  - [Our Pledge](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct#our-pledge)
+  - [Our Standards](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct#our-standards)
+  - [Our Responsibilities](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct#our-responsibilities)
+  - [Scope](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct#scope)
+  - [Enforcement](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct#enforcement)
+  - [Attribution](https://github.com/PolyPhyHub/PolyPhy/wiki/Code-of-Conduct#attribution)
 
 
 
