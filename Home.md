@@ -22,6 +22,17 @@ The pretty useful extension [autodoc](https://www.sphinx-doc.org/en/master/ext/a
   - [Implement your changes](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing#implement-your-changes)
   - [Submit your contribution](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing#submit-your-contribution)
   - [Troubleshooting](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing#troubleshooting)
+- [Maintainer](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing#maintainer-tasks)
+  - [Release](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing#releases)
+- [License](https://github.com/PolyPhyHub/PolyPhy/wiki/License)
+- [Author](https://github.com/PolyPhyHub/PolyPhy/wiki/Authors)
+- [Developer's guide](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide)
+  - [Required Modules](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#required-modules)
+  - [Installation](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#installation)
+  - [Create Release](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#create-release)
+  - [Documentation](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#documentation)
+  - [Collaborative Workflows with GitHub](https://github.com/PolyPhyHub/PolyPhy/wiki/Developer's-guide#collaborative-workflows-with-github)
+
 
 
 
