@@ -1,4 +1,4 @@
-## This is the documentation of polyphy🧬. <br>
+## This is the documentation of polyphy🧬 <br>
 
 Note:
 This is the main page of your project’s [Sphinx](https://www.sphinx-doc.org/) documentation. It is formatted in [reStructuredText](https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html). Add additional pages by creating rst-files in docs and adding them to the [toctree](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html) below. Use then [references](https://www.sphinx-doc.org/en/stable/markup/inline.html) in order to link them from this page, e.g. [Contributors](https://polyphy.readthedocs.io/en/latest/authors.html#authors) and [Changelog](https://polyphy.readthedocs.io/en/latest/changelog.html#changes).
