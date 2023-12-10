@@ -142,4 +142,4 @@ git reset --hard upstream/main
 git checkout -b [new-branch-to-fix-issue]
 ```
 
-Please read the [contribution](https://polyphy.readthedocs.io/en/latest/contributing.html) docs.
+Please read the [contribution](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing) docs.
