@@ -126,7 +126,7 @@ git push upstream --tags
 
 ## Documentation
 
-We are using [Sphinx](http://www.sphinx-doc.org/en/stable/) and [Read the Docs](https://readthedocs.org/). for the documentation. For documentation refer to the [README under the tox section](https://polyphy.readthedocs.io/en/latest/readme.html#Tox)
+We are using [Sphinx](http://www.sphinx-doc.org/en/stable/) and [Read the Docs](https://readthedocs.org/). for the documentation. For documentation refer to the [README under the tox section](https://github.com/PolyPhyHub/PolyPhy/wiki/Overview#tox)
 
 ## Collaborative Workflows with GitHub
 
