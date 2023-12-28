@@ -48,7 +48,6 @@ pip install setuptools
 pip install sphinx
 pip install taichi
 pip install toml
-pip install tox
 pip install yapf
 ```
 
