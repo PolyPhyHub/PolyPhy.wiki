@@ -118,10 +118,6 @@ git push upstream main
 git push upstream --tags
 ```
 
-## Documentation
-
-We are using [Sphinx](http://www.sphinx-doc.org/en/stable/) and [Read the Docs](https://readthedocs.org/). for the documentation. For documentation refer to the [README under the tox section](https://github.com/PolyPhyHub/PolyPhy/wiki/Overview#tox)
-
 ## Collaborative Workflows with GitHub
 
 This will update your .git/config to point to your repository copy of the Polyphy as remote “origin” To fetch pull requests you can add fetch = +refs/pull/*/head:refs/remotes/origin/pr/* to your .git/config as below. .. code-block:: bash
