@@ -87,11 +87,6 @@ From the source top-level directory, Use Pytest as examples below
 ```
 $   pytest -v # All tests
 ```
-Using tox
-```
-$   tox # will download the dependencies you have specified, build the package, install it in a virtual environment and run the tests using pytest.
-```
-
 ## Style Guide for Python Code
 
 Use ```yapf -d --recursive polyphy/ --style=.style.yapf``` to check style.
