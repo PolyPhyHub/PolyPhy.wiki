@@ -82,18 +82,6 @@ This 90-minute workshop covers *PolyPhy*'s research background, all of the 5 abo
 
 ## Services
 
-#### Tox
-Tox is a virtual environment management and test tool that allows you to define and run custom tasks that call executables from Python packages. Tox will download the dependencies you have specified, build the package, install it in a virtual environment and run the tests using pytest. Make sure to install tox in the root of your project if you intend to work on the development.
-
-``` pycon
-tox # download dependencies, build and install package, run tests
-tox -e docs  # to build your documentation
-tox -e build  # to build your package distribution
-tox -e publish  # to test your project uploads correctly in test.pypi.org
-tox -e publish --repository pypi  # to release your package to PyPI
-tox -av  # to list all the tasks available
-```
-
 #### GitHub Actions
 GitHub Actions is being used to test on MacOs as well as Linux. It allows for the automation of the building, testing, and deployment pipline.
 
