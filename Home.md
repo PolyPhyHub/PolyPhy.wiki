@@ -9,7 +9,6 @@ The visualization component facilitates analysis tasks of the estimated network.
 ### Contents
 - [Overview](https://github.com/PolyPhyHub/PolyPhy/wiki/Overview)
   - [How to use polphy](https://github.com/PolyPhyHub/PolyPhy/wiki/Overview#how-to-use-polyphy)
-  - [Tox](https://github.com/PolyPhyHub/PolyPhy/wiki/Overview#tox)
   - [Services](https://github.com/PolyPhyHub/PolyPhy/wiki/Overview#services)
 - [Contributing](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing)
 - [Issue Report](https://github.com/PolyPhyHub/PolyPhy/wiki/Contributing#issue-reports)
